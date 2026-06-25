@@ -1,0 +1,11 @@
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #fdf2f8 0%, #faf5ff 50%, #ede9fe 100%);
+  min-height: 100vh;
+}
+
+.font-dancing {
+  font-family: 'Dancing Script', cursive;
+}

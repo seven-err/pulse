@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Build output
+dist/
+
+# Local database
+server/data/
+
+# Environment (secrets)
+.env
+.env.local
+
+# Deployment caches and artifacts
+.vercel/
+.deploy-*
+.mcp-deploy-*
+.mcp-*
+deploy-args-only.json
+.prepare-mcp-deploy.cjs
+.build-deploy-args.cjs
+.run-deploy-mcp.cjs
+.invoke-deploy-mcp.js
+
+# Editor / backup
+*.bak
+**/build-out.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
