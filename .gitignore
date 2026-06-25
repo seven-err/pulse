@@ -8,6 +8,10 @@ dist/
 # Local database
 server/data/
 
+# Supabase CLI local cache
+supabase/.temp/
+supabase/.branches/
+
 # Environment (secrets)
 .env
 .env.local
