@@ -1,7 +1,7 @@
 
   # pulse
 
-  This is a code bundle for pulse. The original project is available at https://www.figma.com/design/SKNSA9ToOLvpfMBaoifyuu/pulse.
+  This is a code bundle for pulse.
 
   ## Running the code
 
